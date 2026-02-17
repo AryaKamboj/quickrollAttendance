@@ -1,0 +1,231 @@
+/* General Body Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Nicer sans-serif font */
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    background-color: #f0f2f5; /* Lighter grey background */
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px; /* Max width for content */
+    background-color: #fff;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #1a73e8; /* A modern blue */
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.2em;
+}
+
+h2, h3 {
+    color: #202124; /* Dark grey for subheadings */
+    border-bottom: 1px solid #e0e0e0;
+    padding-bottom: 8px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+/* Controls Section */
+.controls {
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Spacing between elements */
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+
+.controls label {
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+.controls input[type="text"] {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    flex-grow: 1; /* Allow input to take available space */
+    min-width: 150px;
+}
+
+/* Button Styles */
+button {
+    padding: 10px 20px;
+    font-size: 1em;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out, transform 0.1s ease;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+button:hover {
+    transform: translateY(-1px); /* Slight lift on hover */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+button:active {
+    transform: translateY(0px);
+}
+
+#startSessionBtn {
+    background-color: #1a73e8; /* Blue */
+}
+#startSessionBtn:hover {
+    background-color: #1558b0;
+}
+
+#stopSessionBtn {
+    background-color: #d93025; /* Red */
+}
+#stopSessionBtn:hover {
+    background-color: #b0261c;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    color: #666666;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Session Info Section */
+#sessionInfo {
+    margin-top: 20px;
+}
+
+#qrCodeContainer {
+    text-align: center;
+    margin: 25px 0;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    border: 1px solid #e0e0e0;
+}
+
+#qrCodeContainer p {
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+#qrCodeImg {
+    max-width: 280px;
+    height: auto;
+    border: 2px solid #1a73e8; /* Border matching theme color */
+    padding: 8px;
+    background-color: white; /* White background for QR code */
+    border-radius: 4px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Attendees List */
+#attendeesContainer h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#attendeeCount {
+    background-color: #1a73e8;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+#attendeeList {
+    list-style: none;
+    padding: 0;
+    max-height: 300px; /* Limit height and allow scrolling */
+    overflow-y: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 5px;
+}
+
+#attendeeList li {
+    background: #f8f9fa; /* Light background for items */
+    margin-bottom: 0; /* Remove margin, use border instead */
+    padding: 12px 15px;
+    border-bottom: 1px solid #e0e0e0; /* Separator lines */
+    font-size: 0.95em;
+    transition: background-color 0.2s ease;
+}
+#attendeeList li:last-child {
+    border-bottom: none;
+}
+#attendeeList li:hover {
+    background-color: #e9ecef;
+}
+
+
+/* Message Area */
+#messageArea {
+    margin-top: 20px;
+    padding: 12px 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.message-success {
+    background-color: #e6f4ea; /* Lighter green */
+    color: #1e8e3e;
+    border: 1px solid #a8d8b7;
+}
+
+.message-error {
+    background-color: #fce8e6; /* Lighter red */
+    color: #c5221f;
+    border: 1px solid #f5c6cb;
+}
+
+/* Utility Classes */
+.hidden {
+    display: none !important;
+}
+
+/* Responsive adjustments (optional, but good practice) */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+    .container {
+        padding: 15px 20px;
+    }
+    .controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .controls input[type="text"], .controls button {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    h1 {
+        font-size: 1.8em;
+    }
+}
+
+/* Add this to your style.css */
+#downloadAttendeesBtn {
+    background-color: #00796b; /* A teal/green color */
+    margin-left: auto; /* Pushes it to the right in the flex container if space allows */
+}
+#downloadAttendeesBtn:hover {
+    background-color: #004d40;
+}
+#downloadAttendeesBtn.hidden { /* Ensure this rule is specific enough */
+    display: none !important;
+}

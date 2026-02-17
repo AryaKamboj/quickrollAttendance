@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Common Colors (can be used by both light and dark themes if appropriate) -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Palette (BMU-like Blue) -->
+    <color name="bmu_blue_light">#4285F4</color> <!-- A slightly lighter, vibrant blue -->
+    <color name="bmu_blue_default">#1a73e8</color> <!-- Your original blue -->
+    <color name="bmu_blue_dark">#1558b0</color>   <!-- A darker shade for primaryDark -->
+
+    <!-- Accent Palette (Example: Amber/Orange) -->
+    <color name="bmu_accent_amber">#FFAB00</color>
+    <color name="bmu_accent_orange">#F4511E</color>
+
+    <!-- Neutral Greys for Text and Backgrounds (Define a few shades) -->
+    <color name="grey_100">#F5F5F5</color> <!-- Very light grey, good for light theme backgrounds -->
+    <color name="grey_200">#EEEEEE</color>
+    <color name="grey_300">#E0E0E0</color> <!-- Light grey for dividers -->
+    <color name="grey_500">#9E9E9E</color> <!-- Medium grey for secondary text -->
+    <color name="grey_700">#616161</color> <!-- Darker grey for primary text on light backgrounds -->
+    <color name="grey_800">#424242</color> <!-- Very dark grey, good for dark theme surfaces -->
+    <color name="grey_900">#212121</color> <!-- Almost black, good for dark theme backgrounds -->
+
+    <!-- Specific semantic colors for light theme -->
+    <color name="light_theme_background">@color/white</color>
+    <color name="light_theme_surface">@color/grey_100</color> <!-- For cards, dialogs in light mode -->
+    <color name="light_theme_text_primary">@color/grey_900</color>
+    <color name="light_theme_text_secondary">@color/grey_700</color>
+    <color name="light_theme_text_tertiary">@color/grey_500</color>
+
+    <!-- Specific semantic colors for dark theme -->
+    <color name="dark_theme_background">@color/grey_900</color>
+    <color name="dark_theme_surface">@color/grey_800</color> <!-- For cards, dialogs in dark mode -->
+    <color name="dark_theme_text_primary">@color/grey_100</color>
+    <color name="dark_theme_text_secondary">@color/grey_300</color>
+    <color name="dark_theme_text_tertiary">@color/grey_500</color>
+</resources>

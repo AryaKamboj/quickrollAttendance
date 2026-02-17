@@ -1,0 +1,44 @@
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Faculty Attendance Portal</title>
+      <link rel="stylesheet" href="style.css">
+      <!-- Add SheetJS library -->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  </head>
+  <body>
+      <h1>BMU Attendance Portal</h1>
+
+      <div class="container">
+          <div class="controls">
+              <label for="courseId">Course ID:</label>
+              <input type="text" id="courseId" value="CS101" placeholder="e.g., CS101">
+              <button id="startSessionBtn">Start Session</button>
+              <button id="stopSessionBtn" disabled>Stop Session</button>
+              <!-- Add Download Button -->
+              <button id="downloadAttendeesBtn" class="hidden">Download Attendees (Excel)</button>
+          </div>
+
+          <div id="messageArea"></div>
+
+          <div id="sessionInfo" class="hidden">
+              <h2>Current Session: <span id="currentCourseId"></span> (<span id="currentSessionId"></span>)</h2>
+              <div id="qrCodeContainer">
+                  <p>Students: Scan the QR Code below</p>
+                  <img id="qrCodeImg" src="" alt="QR Code">
+              </div>
+
+              <div id="attendeesContainer">
+                  <h3>Attendees <span id="attendeeCount">(0)</span>:</h3>
+                  <ul id="attendeeList">
+                      <!-- Attendees will be listed here -->
+                  </ul>
+              </div>
+          </div>
+      </div>
+
+      <script src="script.js"></script>
+  </body>
+  </html>
